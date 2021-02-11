@@ -52,3 +52,5 @@ export class MapModule { }
 ```
 
 AAD and SubscriptionKey authentication are supported.
+
+Please note that all the directives can be used either as html tag or applied to an html element as an attribute tag. For example, the map can be displayed using `<azure-map></azure-map>` or `<div azure-map></div>`.
