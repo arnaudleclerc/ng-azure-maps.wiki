@@ -1,6 +1,3 @@
-
-### Polyon layers
-
 A polygon layer can be added using the `map-polygon-layer` directive. The id of the data source to display on the layer can be specified on the `dataSourceId` binding on the directive.
 
 For more information on the customization of the layer, please refer to the [Azure Maps Documentation](https://docs.microsoft.com/en-us/azure/azure-maps/map-add-shape).
