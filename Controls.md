@@ -21,7 +21,7 @@ A Scalebar control can also be added using the `map-scalebar-control` directive.
 "scripts": ["projects/sample-map-with-controls/src/azure-maps-scale-bar-control.min.js"]
 ```
 
-You can found the script on the [GitHub repository for the scalebar](https://github.com/Azure-Samples/azure-maps-scale-bar-control). 
+You can find the script on the [GitHub repository for the scalebar](https://github.com/Azure-Samples/azure-maps-scale-bar-control). 
 Once the script is included, you can use the `map-scalebar-control` directive as follows : 
 
 ```
